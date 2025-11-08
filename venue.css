@@ -1,0 +1,20 @@
+body{
+    margin:0 auto;
+    min-height:100vh;
+}
+.home{
+    font-weight: bold !important;
+    text-decoration:underline !important;
+}
+.image{
+    background-image: url("images/image\ 17\ \(1\).png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height:300px;
+}
+.dream{
+    background-color:lightgray !important;
+}
+.footer{
+    background-color: lightgrey !important;
+}
